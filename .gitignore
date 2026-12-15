@@ -3,3 +3,8 @@
 .RData
 .Ruserdata
 .DS_Store
+
+2026/*.env
+*.env
+
+resources/*.DS_Store
